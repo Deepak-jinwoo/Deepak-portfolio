@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { 
+    @apply font-body bg-surface text-on-surface selection:bg-primary/30 scroll-smooth;
+  }
+  h1, h2, h3, h4, h5, h6 { 
+    @apply font-headline; 
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(25, 37, 64, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .text-glow {
+    text-shadow: 0 0 15px rgba(83, 221, 252, 0.4);
+  }
+}
