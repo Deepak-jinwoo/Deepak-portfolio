@@ -1,4 +1,5 @@
 import React from 'react';
+import profileImage from '../assets/Deepak.jpeg';
 
 const About = () => {
   return (
@@ -7,9 +8,18 @@ const About = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
           <div className="lg:col-span-5">
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-8">Architecting <span className="text-primary italic">The Future</span></h2>
+            
+            <div className="flex flex-col sm:flex-row gap-8 mb-8 items-center sm:items-start">
+              <div className="w-48 h-48 shrink-0 rounded-2xl overflow-hidden border border-outline-variant/20 shadow-[0_0_30px_rgba(83,221,252,0.15)] glow-img hover:scale-105 transition-transform duration-500">
+                <img src={profileImage} alt="Deepak M S" className="w-full h-full object-cover" />
+              </div>
+              <div className="space-y-6 text-on-surface-variant leading-relaxed">
+                <p>I am currently an Information Technology student at <span className="text-on-surface font-semibold">KCG College of Technology</span> (2023–2027). With a current <span className="text-secondary font-bold">CGPA of 7.3</span>, I balance academic rigor with hands-on technical exploration.</p>
+                <p>My interests lie at the intersection of Full Stack Web Development and Software Engineering. I thrive on the challenge of taking a complex problem and distilling it into a clean, efficient, and user-centric digital solution.</p>
+              </div>
+            </div>
+            
             <div className="space-y-6 text-on-surface-variant leading-relaxed">
-              <p>I am currently an Information Technology student at <span className="text-on-surface font-semibold">KCG College of Technology</span> (2023–2027). With a current <span className="text-secondary font-bold">CGPA of 7.3</span>, I balance academic rigor with hands-on technical exploration.</p>
-              <p>My interests lie at the intersection of Full Stack Web Development and Software Engineering. I thrive on the challenge of taking a complex problem and distilling it into a clean, efficient, and user-centric digital solution.</p>
               <p>My career goal is to become a high-impact Software Engineer where I can leverage my technical skills in modern frameworks and blockchain technologies to build products that matter.</p>
             </div>
           </div>

@@ -1,5 +1,4 @@
 import React from 'react';
-import profileImage from '../assets/Deepak.jpeg';
 
 const Hero = () => {
   return (
@@ -26,13 +25,14 @@ const Hero = () => {
           </div>
         </div>
         <div className="hidden lg:block">
-          <div className="relative w-full aspect-square rounded-[2rem] overflow-hidden border border-outline-variant/20 shadow-2xl">
-            <img 
-              alt="Deepak MS Portrait" 
-              className="w-full h-full object-cover transition-all duration-700" 
-              src={profileImage}
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+          <div className="relative w-full aspect-square flex items-center justify-center pointer-events-none">
+            <div className="absolute top-1/2 left-1/2 w-[300px] h-[300px] -mt-[150px] -ml-[150px] border border-primary/30 rounded-full animate-[spin_10s_linear_infinite] shadow-[0_0_50px_rgba(83,221,252,0.15)] flex items-center justify-center">
+              <div className="w-[220px] h-[220px] border border-secondary/30 rounded-full animate-[spin_7s_linear_infinite_reverse] shadow-[0_0_40px_rgba(172,138,255,0.15)] flex items-center justify-center">
+                <div className="w-[140px] h-[140px] border border-tertiary/30 hover:scale-110 transition-transform duration-700 rounded-full animate-[spin_5s_linear_infinite] shadow-[0_0_30px_rgba(105,246,184,0.15)] flex items-center justify-center">
+                  <div className="w-24 h-24 rounded-full bg-gradient-to-tr from-primary via-secondary to-tertiary blur-2xl opacity-70 animate-pulse"></div>
+                </div>
+              </div>
+            </div>
             <div className="absolute bottom-8 left-8">
               <div className="glass-panel p-6 rounded-2xl border border-white/10">
                 <p className="text-4xl font-bold text-primary font-headline">2027</p>
